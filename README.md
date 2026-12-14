@@ -1,4 +1,4 @@
-# MINI-PROJECT-1 Data cleaning in excel
+# MINI-PROJECT-1 FMCG Retail Sales Data cleaning in excel
 loaded to power query
 checked duplicate raws and blank rows ,removed
 trimmed ,cleaned and capitalized each categorical columns
